@@ -1,22 +1,21 @@
 # SPDX-License-Identifier: MIT
 """Write the houseplant's one-line performance review to entry.txt.
 
-The line is judged as a plant's appraisal of its owner: specific care
-detail, flat workplace language, and a twist in the last words.
+Rebuild for the final round: the plant files a calm annual review and
+the twist lands in the last words — the fern it envies is plastic.
 """
 
 import os
 
 LINE = (
-    "Performance concern: he bought my replacement in April, kept us "
-    "both on the sill, and now waters whichever of us looks more "
-    "likely to forgive him."
+    "Annual review: for 36 straight Sundays he watered the fern "
+    "beside me and left me dry; someone should tell him which of "
+    "us is plastic."
 )
 
 
 def main() -> None:
-    # Grader runs the program with MAKEFUN_OUTPUT_DIR set; /output is
-    # the documented fallback when it is not.
+    # Grader sets MAKEFUN_OUTPUT_DIR; /output is the fallback.
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
