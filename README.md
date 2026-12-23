@@ -19,6 +19,14 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 cat /tmp/out/entry.txt
 ```
 
+## How the joke is built
+
+- A calm appraisal opening sets the workplace tone.
+- The exact count of Sundays makes the neglect concrete.
+- Watering the neighbour plant shows favouritism, not forgetfulness.
+- The final word reveals the neighbour never needed water at all.
+- Nothing explains the joke after the reveal lands.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
